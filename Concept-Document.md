@@ -22,5 +22,6 @@
 # 4 The Premise
 
 ### 4.1 Game Setting
-
+* This is a top down tower defense game where the objective is to stop the enemies from reaching the end of the map through buying towers and making your defenses stronger.
 ### 4.2 Player's Role
+* The player is in charge of deciding where and when to upgrade their defenses as well as managing their resources. These resources include money, health, and the towers that you wish to upgrade.
