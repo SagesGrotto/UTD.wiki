@@ -36,7 +36,7 @@ Different enemies (normal, brute, speedy, boss etc)
 Pathing script, health until killed etc (spawning how? timed? Spaced?)
 
 Map Concept
-![Concept TD](https://user-images.githubusercontent.com/98358913/159797894-5bb630ed-6211-4450-9074-63868e381d83.png)
+![Concept TD](https://user-images.githubusercontent.com/98358913/159798725-ded6afb0-db42-40c2-bf20-9aaf8b92ad0e.png)
 ![Concept Enemy](https://user-images.githubusercontent.com/41018234/159798058-8a999321-3195-4fcc-8136-385e21177581.png)
 
 Enemy Concept
