@@ -27,7 +27,7 @@ __TD is a Top-down tower defense game where the player must defend the castle fr
 * The player is in charge of deciding where and when to upgrade their defenses as well as managing their resources. These resources include money, health, and the towers that you wish to upgrade.
 
 
-### Notes
+# Notes
 Towers --
 Script to locate enemies, target, and shoot.
 Upgrade(s)?
