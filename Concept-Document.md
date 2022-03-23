@@ -32,6 +32,7 @@ __TD is a Top-down tower defense game where the player must defend the castle fr
 Script to locate enemies, target, and shoot.
 Upgrade(s)?
 Buy plots to build tower (not free-place)
+Do we want/need a popup hud to display said upgrade/other stats of said tower?
 ### Enemies --
 Different enemies (normal, brute, speedy, boss etc)
 Pathing script, health until killed etc (spawning how? timed? Spaced?)
