@@ -27,13 +27,20 @@ __TD is a Top-down tower defense game where the player must defend the castle fr
 * The player is in charge of deciding where and when to upgrade their defenses as well as managing their resources. These resources include money, health, and the towers that you wish to upgrade.
 
 
-notes
+### Notes
 Towers --
 Script to locate enemies, target, and shoot.
+Upgrade(s)?
 Buy plots to build tower (not free-place)
 Enemies --
 Different enemies (normal, brute, speedy, boss etc)
 Pathing script, health until killed etc (spawning how? timed? Spaced?)
+Game Manager Script -- 
+Money Gaining from enemy kills
+Lives
+Round managing
+Map Script --
+Plot management, tower plot purchasing
 
 Map Concept
 ![Concept TD](https://user-images.githubusercontent.com/98358913/159798725-ded6afb0-db42-40c2-bf20-9aaf8b92ad0e.png)
