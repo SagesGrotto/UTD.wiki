@@ -45,6 +45,9 @@ Plot management, tower plot purchasing
 ### Map Concept
 ![Concept TD](https://user-images.githubusercontent.com/98358913/159798725-ded6afb0-db42-40c2-bf20-9aaf8b92ad0e.png)
 ![Concept Enemy](https://user-images.githubusercontent.com/41018234/159798058-8a999321-3195-4fcc-8136-385e21177581.png)
+![Concept Map with Towers and Enemies]
+![Sample Map with enemies](https://user-images.githubusercontent.com/41018234/159799226-980505f5-3b5e-420c-8d21-85bc04fc51f2.png)
+
 
 Enemy Concept
 
