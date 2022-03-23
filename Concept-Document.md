@@ -7,7 +7,7 @@
 # 1 Game Overview
 * TITLE: 
 * PLATFORM: PC Standalone
-* GENRE: 
+* GENRE: Tower Defense
 * RATING: (E) ESRB
 * TARGET: Casual gamers (aging from 8-10)
 ### 1.1 High Concept
@@ -20,7 +20,6 @@
 # 3 Game Objectives
 
 # 4 The Premise
-This is a test.
 
 ### 4.1 Game Setting
 
