@@ -11,8 +11,8 @@
 * RATING: (E) ESRB
 * TARGET: Casual gamers (aging from 8-10)
 ### 1.1 High Concept
-
-> 
+__TD is a Top-down tower defense game where the player must defend the castle from a horde of enemies by purchasing different locations and building defensive towers to destroy all enemies.
+> In this mystical time, war has come. Defend your land!
 # 2 Game Features
 ### 2.1 Unique Selling Points
 * 
