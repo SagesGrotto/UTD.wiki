@@ -15,10 +15,10 @@ __TD is a Top-down tower defense game where the player must defend the castle fr
 > In this mystical time, war has come. Defend your land!
 # 2 Game Features
 ### 2.1 Unique Selling Points
-* 
+* Tower plot placement
 * 
 # 3 Game Objectives
-
+* Hold your defenses and stop the enemies from reaching your castle by building defensive towers.
 # 4 The Premise
 
 ### 4.1 Game Setting
