@@ -1,17 +1,16 @@
-
 # CONTENTS 
 1. [Game Overview](https://github.com/SagesGrotto/__TD/wiki/Concept-Document#1-game-overview)
 2. [Game Features](https://github.com/SagesGrotto/__TD/wiki/Concept-Document#2-game-features)
 3. [Game Objectives](https://github.com/SagesGrotto/__TD/wiki/Concept-Document#3-game-objectives)
 4. [Premise](https://github.com/SagesGrotto/__TD/wiki/Concept-Document#4-premise)
 # 1 Game Overview
-* TITLE: 
+* TITLE: Undercore Tower Defense
 * PLATFORM: PC Standalone
 * GENRE: Tower Defense
 * RATING: (E) ESRB
 * TARGET: Casual gamers (aging from 8-10)
 ### 1.1 High Concept
-__TD is a Top-down tower defense game where the player must defend the castle from a horde of enemies by purchasing different locations and building defensive towers to destroy all enemies.
+UTD is a Top-down tower defense game where the player must defend the castle from a horde of enemies by purchasing different locations and building defensive towers to destroy all enemies.
 > In this mystical time, war has come. Defend your land!
 # 2 Game Features
 ### 2.1 Unique Selling Points
